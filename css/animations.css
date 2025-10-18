@@ -1,0 +1,90 @@
+/* ===== floating cards (hero) ===== */
+.floating {
+  animation: float 3s ease-in-out infinite;
+}
+.floating-delay {
+  animation: float 3s ease-in-out infinite;
+  animation-delay: 0.5s;
+}
+.floating-delay-2 {
+  animation: float 3s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+}
+
+/* ===== background circles (hero) ===== */
+.hero-animation {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+}
+.floating-elements {
+  position: absolute;
+  inset: 0;
+}
+.element {
+  position: absolute;
+  border-radius: 50%;
+  background: linear-gradient(
+    45deg,
+    rgba(102, 126, 234, 0.15),
+    rgba(118, 75, 162, 0.15)
+  );
+  animation: float-bg 6s ease-in-out infinite;
+}
+.element-1 {
+  width: 120px;
+  height: 120px;
+  top: 15%;
+  left: 8%;
+  animation-delay: 0s;
+}
+.element-2 {
+  width: 180px;
+  height: 180px;
+  top: 60%;
+  right: 15%;
+  animation-delay: 2s;
+}
+.element-3 {
+  width: 90px;
+  height: 90px;
+  bottom: 20%;
+  left: 30%;
+  animation-delay: 4s;
+}
+
+@keyframes float-bg {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-30px) rotate(180deg);
+    opacity: 0.6;
+  }
+}
+
+/* ===== spinner (pre-loader) ===== */
+.spinner {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
