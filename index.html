@@ -19,33 +19,25 @@
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+
+    <script src="components/layout.js" defer></script>
+
 </head>
 
 <body>
     <!-- Pre-loader -->
+    <div class="preloader" id="preloader">
+        <div class="loader"></div>
+    </div>
     <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <img src="assets/images/logo.png" alt="SoftTech Institute" class="logo-img">
-                <h2>SoftTech Institute</h2>
-            </div>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#courses" class="nav-link">Courses</a></li>
-                <li><a href="#courses" class="nav-link">Courses</a></li>
-                <li><a href="#courses" class="nav-link">Courses</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-                <li><button class="btn-enroll">Enroll Now</button></li>
-            </ul>
-            <div class="hamburger" id="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-        </div>
-    </nav>
+    <include-html src="partials/header.html"></include-html>
+
 
     <!-- Hero Section -->
     <section id="home" class="hero">
@@ -53,9 +45,8 @@
             <div class="hero-content">
                 <div class="hero-text">
                     <span class="hero-badge">🚀 #1 Digital Marketing Institute</span>
-                    <h1 class="hero-title">
+                    <h1 class="hero-title" style="font-size: 50px;">
                         Master Digital Marketing And Transform Your Career
-                      
                     </h1>
                     <p class="hero-subtitle">
                         Learn from industry experts with hands-on projects, live campaigns,
@@ -92,6 +83,11 @@
                         <h4>SEO Mastery</h4>
                         <p>Rank #1 on Google</p>
                     </div>
+                    <div class="hero-card floating">
+                        <i class="fas fa-chart-line"></i>
+                        <h4>Web Designing</h4>
+                        <p>Make your Live Website</p>
+                    </div>
                     <div class="hero-card floating-delay">
                         <i class="fab fa-facebook"></i>
                         <h4>Social Media</h4>
@@ -99,8 +95,13 @@
                     </div>
                     <div class="hero-card floating-delay-2">
                         <i class="fas fa-bullhorn"></i>
-                        <h4>PPC Campaigns</h4>
-                        <p>Maximum ROI</p>
+                        <h4>Digital Marketing</h4>
+                        <p>Boost Your Brand Visibility</p>
+                    </div>
+                    <div class="hero-card floating-delay-2">
+                        <i class="fas fa-bullhorn"></i>
+                        <h4>Lead Generation</h4>
+                        <p>Turn Clicks into Customers</p>
                     </div>
                 </div>
             </div>
@@ -114,62 +115,17 @@
         </div>
     </section>
 
-  
+
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <div class="footer-logo">
-                        <h2>SoftTech Institute</h2>
-                        <p>Empowering careers through digital education</p>
-                    </div>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About Us</a></li>
-                        <li><a href="#courses">Courses</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Courses</h3>
-                    <ul>
-                        <li><a href="#">SEO Training</a></li>
-                        <li><a href="#">Social Media Marketing</a></li>
-                        <li><a href="#">Google Ads</a></li>
-                        <li><a href="#">Content Marketing</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Support</h3>
-                    <ul>
-                        <li><a href="#">Help Center</a></li>
-                        <li><a href="#">Student Portal</a></li>
-                        <li><a href="#">Career Support</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 SoftTech Institute. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+    <!-- wave divider -->
+    <include-html src="partials/footer.html"></include-html>
+
+
 
     <!-- Back to Top Button -->
-    <button class="back-to-top" id="backToTop">
+    <!-- <button class="back-to-top" id="backToTop">
         <i class="fas fa-chevron-up"></i>
-    </button>
+    </button> -->
 
     <!-- JavaScript Files -->
     <script src="js/main.js"></script>

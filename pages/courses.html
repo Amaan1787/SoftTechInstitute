@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Courses - SoftTech Institute</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/courses.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Library for scroll animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Swiper CSS for carousels -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Particles.js for background effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+
+    <!-- Component Loader -->
+    <script src="../components/layout.js" defer></script>
+</head>
+
+<body>
+    <!-- Pre-loader -->
+    <div class="preloader" id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Include Header -->
+    <include-html src="../partials/header.html"></include-html>
+
+    <!-- Particle Background -->
+    <div id="stgi-particles-bg"></div>
+
+    <!-- Hero Section -->
+    <section class="stgi-courses-hero">
+        <div class="container">
+            <div class="stgi-hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <h1 class="stgi-hero-title">Master Digital Skills</h1>
+                <p class="stgi-hero-subtitle">Transform your career with industry-leading courses designed by experts
+                </p>
+                <div class="stgi-hero-stats">
+                    <div class="stgi-stat" data-aos="fade-up" data-aos-delay="200">
+                        <span class="stgi-stat-number">10,000+</span>
+                        <span class="stgi-stat-label">Students Trained</span>
+                    </div>
+                    <div class="stgi-stat" data-aos="fade-up" data-aos-delay="400">
+                        <span class="stgi-stat-number">95%</span>
+                        <span class="stgi-stat-label">Job Placement</span>
+                    </div>
+                    <div class="stgi-stat" data-aos="fade-up" data-aos-delay="600">
+                        <span class="stgi-stat-number">4.5/5</span>
+                        <span class="stgi-stat-label">Student Rating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Filter Tabs -->
+    <section class="stgi-filter-section">
+        <div class="container">
+            <div class="stgi-filter-tabs" data-aos="fade-up">
+                <button class="stgi-filter-btn active" data-filter="all">All Courses</button>
+                <button class="stgi-filter-btn" data-filter="marketing">Marketing</button>
+                <button class="stgi-filter-btn" data-filter="design">Design</button>
+                <button class="stgi-filter-btn" data-filter="development">Development</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="stgi-courses-section">
+        <div class="container">
+            <div class="stgi-course-grid">
+                <!-- Course Card 1: Digital Marketing -->
+                <div class="stgi-course-card" data-category="marketing" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stgi-card-image">
+                        <div class="stgi-card-badge stgi-badge-hot">HOT</div>
+                        <div class="stgi-course-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="stgi-card-content">
+                        <div class="stgi-course-meta">
+                            <span class="stgi-course-level stgi-level-intermediate">Intermediate</span>
+                            <span class="stgi-course-duration">8 Weeks</span>
+                        </div>
+                        <h3 class="stgi-course-title">Complete Digital Marketing</h3>
+                        <p class="stgi-course-description">Master all aspects of digital marketing from SEO to social
+                            media advertising and analytics.</p>
+
+                        <div class="stgi-course-features">
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>SEO & SEM Strategies</span>
+                            </div>
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Social Media Marketing</span>
+                            </div>
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Google Analytics</span>
+                            </div>
+                        </div>
+
+                        <div class="stgi-course-instructor">
+                            <div class="stgi-instructor-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="stgi-instructor-info">
+                                <span class="stgi-instructor-name">Rahul Sharma</span>
+                                <div class="stgi-instructor-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>4.9</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stgi-card-footer">
+                            <div class="stgi-course-price">
+                                <span class="stgi-price-current">₹15,999</span>
+                                <span class="stgi-price-original">₹25,999</span>
+                            </div>
+                            <button class="stgi-enroll-btn">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 2: Social Media Marketing -->
+                <div class="stgi-course-card" data-category="marketing" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stgi-card-image">
+                        <!-- <div class="stgi-card-overlay">
+                            <button class="stgi-preview-btn">
+                                <i class="fas fa-play"></i>
+                                Preview Course
+                            </button>
+                        </div> -->
+                        <div class="stgi-card-badge stgi-badge-new">NEW</div>
+                        <div class="stgi-course-icon">
+                            <i class="fab fa-facebook"></i>
+                        </div>
+                    </div>
+                    <div class="stgi-card-content">
+                        <div class="stgi-course-meta">
+                            <span class="stgi-course-level stgi-level-beginner">Beginner</span>
+                            <span class="stgi-course-duration">6 Weeks</span>
+                        </div>
+                        <h3 class="stgi-course-title">Social Media Marketing Mastery</h3>
+                        <p class="stgi-course-description">Build powerful social media campaigns across all major
+                            platforms and grow your brand online.</p>
+
+                        <div class="stgi-course-features">
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Instagram & Facebook Ads</span>
+                            </div>
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Content Strategy</span>
+                            </div>
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Influencer Marketing</span>
+                            </div>
+                        </div>
+
+                        <div class="stgi-course-instructor">
+                            <div class="stgi-instructor-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="stgi-instructor-info">
+                                <span class="stgi-instructor-name">Priya Patel</span>
+                                <div class="stgi-instructor-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>4.8</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stgi-card-footer">
+                            <div class="stgi-course-price">
+                                <span class="stgi-price-current">₹12,999</span>
+                                <span class="stgi-price-original">₹18,999</span>
+                            </div>
+                            <button class="stgi-enroll-btn">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 3: Web Designing -->
+                <div class="stgi-course-card" data-category="development" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stgi-card-image">
+                        <!-- <div class="stgi-card-overlay">
+                            <button class="stgi-preview-btn">
+                                <i class="fas fa-play"></i>
+                                Preview Course
+                            </button>
+                        </div> -->
+                        <div class="stgi-card-badge stgi-badge-popular">POPULAR</div>
+                        <div class="stgi-course-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                    </div>
+                    <div class="stgi-card-content">
+                        <div class="stgi-course-meta">
+                            <span class="stgi-course-level stgi-level-intermediate">Intermediate</span>
+                            <span class="stgi-course-duration">10 Weeks</span>
+                        </div>
+                        <h3 class="stgi-course-title">Modern Web Design</h3>
+                        <p class="stgi-course-description">Create stunning, responsive websites using the latest design
+                            trends and technologies.</p>
+
+                        <div class="stgi-course-features">
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>UI/UX Design Principles</span>
+                            </div>
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Figma & Adobe XD</span>
+                            </div>
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Responsive Design</span>
+                            </div>
+                        </div>
+
+                        <div class="stgi-course-instructor">
+                            <div class="stgi-instructor-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="stgi-instructor-info">
+                                <span class="stgi-instructor-name">Arjun Singh</span>
+                                <div class="stgi-instructor-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>4.9</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stgi-card-footer">
+                            <div class="stgi-course-price">
+                                <span class="stgi-price-current">₹18,999</span>
+                                <span class="stgi-price-original">₹28,999</span>
+                            </div>
+                            <button class="stgi-enroll-btn">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 4: SEO -->
+                <div class="stgi-course-card" data-category="marketing" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stgi-card-image">
+                        <!-- <div class="stgi-card-overlay">
+                            <button class="stgi-preview-btn">
+                                <i class="fas fa-play"></i>
+                                Preview Course
+                            </button>
+                        </div> -->
+                        <div class="stgi-course-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                    </div>
+                    <div class="stgi-card-content">
+                        <div class="stgi-course-meta">
+                            <span class="stgi-course-level stgi-level-advanced">Advanced</span>
+                            <span class="stgi-course-duration">12 Weeks</span>
+                        </div>
+                        <h3 class="stgi-course-title">Advanced SEO Mastery</h3>
+                        <p class="stgi-course-description">Dominate search engines with advanced SEO techniques and rank
+                            websites on Google's first page.</p>
+
+                        <div class="stgi-course-features">
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Technical SEO</span>
+                            </div>
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Link Building Strategies</span>
+                            </div>
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Local SEO</span>
+                            </div>
+                        </div>
+
+                        <div class="stgi-course-instructor">
+                            <div class="stgi-instructor-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="stgi-instructor-info">
+                                <span class="stgi-instructor-name">Vikash Kumar</span>
+                                <div class="stgi-instructor-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>4.9</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stgi-card-footer">
+                            <div class="stgi-course-price">
+                                <span class="stgi-price-current">₹22,999</span>
+                                <span class="stgi-price-original">₹32,999</span>
+                            </div>
+                            <button class="stgi-enroll-btn">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 5: Lead Generation -->
+                <div class="stgi-course-card" data-category="marketing" data-aos="fade-up" data-aos-delay="500">
+                    <div class="stgi-card-image">
+                        <!-- <div class="stgi-card-overlay">
+                            <button class="stgi-preview-btn">
+                                <i class="fas fa-play"></i>
+                                Preview Course
+                            </button>
+                        </div> -->
+                        <div class="stgi-card-badge stgi-badge-trending">TRENDING</div>
+                        <div class="stgi-course-icon">
+                            <i class="fas fa-magnet"></i>
+                        </div>
+                    </div>
+                    <div class="stgi-card-content">
+                        <div class="stgi-course-meta">
+                            <span class="stgi-course-level stgi-level-intermediate">Intermediate</span>
+                            <span class="stgi-course-duration">8 Weeks</span>
+                        </div>
+                        <h3 class="stgi-course-title">Lead Generation Mastery</h3>
+                        <p class="stgi-course-description">Generate high-quality leads consistently using proven
+                            strategies and automation tools.</p>
+
+                        <div class="stgi-course-features">
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Landing Page Design</span>
+                            </div>
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Email Marketing</span>
+                            </div>
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>CRM Integration</span>
+                            </div>
+                        </div>
+
+                        <div class="stgi-course-instructor">
+                            <div class="stgi-instructor-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="stgi-instructor-info">
+                                <span class="stgi-instructor-name">Neha Gupta</span>
+                                <div class="stgi-instructor-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>4.8</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stgi-card-footer">
+                            <div class="stgi-course-price">
+                                <span class="stgi-price-current">₹16,999</span>
+                                <span class="stgi-price-original">₹24,999</span>
+                            </div>
+                            <button class="stgi-enroll-btn">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 6: Graphic Design -->
+                <div class="stgi-course-card" data-category="design" data-aos="fade-up" data-aos-delay="600">
+                    <div class="stgi-card-image">
+                        <!-- <div class="stgi-card-overlay">
+                            <button class="stgi-preview-btn">
+                                <i class="fas fa-play"></i>
+                                Preview Course
+                            </button>
+                        </div> -->
+                        <div class="stgi-course-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                    </div>
+                    <div class="stgi-card-content">
+                        <div class="stgi-course-meta">
+                            <span class="stgi-course-level stgi-level-beginner">Beginner</span>
+                            <span class="stgi-course-duration">8 Weeks</span>
+                        </div>
+                        <h3 class="stgi-course-title">Graphic Design Fundamentals</h3>
+                        <p class="stgi-course-description">Master visual communication through typography, color theory,
+                            and professional design software.</p>
+
+                        <div class="stgi-course-features">
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Adobe Creative Suite</span>
+                            </div>
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Brand Identity Design</span>
+                            </div>
+                            <div class="stgi-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Print & Digital Design</span>
+                            </div>
+                        </div>
+
+                        <div class="stgi-course-instructor">
+                            <div class="stgi-instructor-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="stgi-instructor-info">
+                                <span class="stgi-instructor-name">Ravi Mehta</span>
+                                <div class="stgi-instructor-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>4.7</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="stgi-card-footer">
+                            <div class="stgi-course-price">
+                                <span class="stgi-price-current">₹14,999</span>
+                                <span class="stgi-price-original">₹21,999</span>
+                            </div>
+                            <button class="stgi-enroll-btn">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <!-- Testimonials Section -->
+    <section class="stgi-testimonials-section">
+        <div class="container">
+            <h2 class="stgi-section-title" data-aos="fade-up">What Our Students Say</h2>
+            <div class="swiper stgi-testimonials-swiper" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper-wrapper">
+                    <!-- Existing Testimonial 1 -->
+                    <div class="swiper-slide">
+                        <div class="stgi-testimonial-card">
+                            <div class="stgi-testimonial-content">
+                                <p>"SoftTech Institute completely transformed my career. helped me land my dream job!"</p>
+                            </div>
+                            <div class="stgi-testimonial-author">
+                                <div class="stgi-author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="stgi-author-info">
+                                    <h4>Amit Sharma</h4>
+                                    <span>Digital Marketing Manager at TechCorp</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Existing Testimonial 2 -->
+                    <div class="swiper-slide">
+                        <div class="stgi-testimonial-card">
+                            <div class="stgi-testimonial-content">
+                                <p>"The courses are incredibly well-structured and the instructors are industry experts.
+                                    Highly recommend to anyone looking to upskill!"</p>
+                            </div>
+                            <div class="stgi-testimonial-author">
+                                <div class="stgi-author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="stgi-author-info">
+                                    <h4>Priya Singh</h4>
+                                    <span>Freelance Web Designer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Existing Testimonial 3 -->
+                    <div class="swiper-slide">
+                        <div class="stgi-testimonial-card">
+                            <div class="stgi-testimonial-content">
+                                <p>"From zero knowledge to confident SEO specialist in just 3 months. The hands-on
+                                    projects made all the difference!"</p>
+                            </div>
+                            <div class="stgi-testimonial-author">
+                                <div class="stgi-author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="stgi-author-info">
+                                    <h4>Rohit Patel</h4>
+                                    <span>SEO Analyst at Growth Agency</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- NEW Testimonial 4 -->
+                    <div class="swiper-slide">
+                        <div class="stgi-testimonial-card">
+                            <div class="stgi-testimonial-content">
+                                <p>"The graphic design course opened up so many opportunities for me. Now I'm running my
+                                    own design studio!"</p>
+                            </div>
+                            <div class="stgi-testimonial-author">
+                                <div class="stgi-author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="stgi-author-info">
+                                    <h4>Kavya Desai</h4>
+                                    <span>Creative Director at Design Studio</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- NEW Testimonial 5 -->
+                    <div class="swiper-slide">
+                        <div class="stgi-testimonial-card">
+                            <div class="stgi-testimonial-content">
+                                <p>"Best investment I made for my career! The lead generation techniques I learned
+                                    helped me triple my business revenue."</p>
+                            </div>
+                            <div class="stgi-testimonial-author">
+                                <div class="stgi-author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="stgi-author-info">
+                                    <h4>Rajesh Kumar</h4>
+                                    <span>Business Owner & Entrepreneur</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- NEW Testimonial 6 -->
+                    <div class="swiper-slide">
+                        <div class="stgi-testimonial-card">
+                            <div class="stgi-testimonial-content">
+                                <p>"The social media marketing course was a game-changer. I went from 0 followers to
+                                    50K+ in just 6 months!"</p>
+                            </div>
+                            <div class="stgi-testimonial-author">
+                                <div class="stgi-author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="stgi-author-info">
+                                    <h4>Sneha Reddy</h4>
+                                    <span>Social Media Influencer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="color: red; margin-top: 1rem;" class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA Section -->
+    <section class="stgi-cta-section" data-aos="fade-up">
+        <div class="container">
+            <div class="stgi-cta-content">
+                <h2>Ready to Start Your Journey?</h2>
+                <p>Join thousands of successful students and transform your career today</p>
+                <div class="stgi-cta-buttons">
+                    <button class="stgi-cta-btn stgi-cta-primary">Browse All Courses</button>
+                    <button class="stgi-cta-btn stgi-cta-secondary">Book Free Consultation</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include Footer -->
+    <include-html src="../partials/footer.html"></include-html>
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="../js/courses.js"></script>
+</body>
+
+</html>

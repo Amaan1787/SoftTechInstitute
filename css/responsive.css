@@ -126,3 +126,486 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/*Contact page */
+
+/* ===== CONTACT PAGE RESPONSIVE - SoftTech Institute ===== */
+
+/* Mobile First: Base styles (up to 768px) */
+@media (max-width: 768px) {
+  /* Page title and description */
+  h1[style*="font-size: 3rem"] {
+    font-size: 2.25rem !important;
+    padding: 0 1rem;
+    line-height: 1.2;
+  }
+
+  p[style*="font-size: 1.25rem"] {
+    font-size: 1rem !important;
+    padding: 0 1rem;
+    margin: 0 auto 3rem !important;
+  }
+
+  /* Main grid - stack vertically on mobile */
+  div[style*="display: grid; grid-template-columns: 1fr 1fr"] {
+    display: block !important;
+    gap: 3rem !important;
+  }
+
+  /* Contact form card */
+  div[style*="background: white; border-radius: 1rem; padding: 3rem"] {
+    padding: 2rem 1.5rem !important;
+    margin: 0 1rem 3rem !important;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08) !important;
+  }
+
+  /* Form title */
+  h2[style*="Send us a Message"] {
+    font-size: 1.375rem !important;
+    text-align: center;
+    margin-bottom: 1.5rem !important;
+  }
+
+  /* Name fields - stack on mobile */
+  div[style*="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem"] {
+    display: block !important;
+  }
+
+  div[style*="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem"] > div {
+    margin-bottom: 1.5rem;
+  }
+
+  /* All form inputs and textarea */
+  input[style*="width: 100%"],
+  textarea[style*="width: 100%"] {
+    padding: 0.875rem !important;
+    font-size: 16px !important; /* Prevents iOS zoom */
+    width: calc(100% - 1.75rem) !important;
+    min-height: 48px !important; /* Touch-friendly */
+  }
+
+  /* Form labels */
+  label[style*="display: block"] {
+    font-size: 0.9rem !important;
+    margin-bottom: 0.375rem !important;
+  }
+
+  /* Submit button */
+  button[type="submit"] {
+    width: 100% !important;
+    padding: 1rem !important;
+    font-size: 1rem !important;
+    margin-top: 1rem !important;
+  }
+
+  /* Contact Information Card */
+  div[style*="background: linear-gradient(135deg, #107fff, #7dc2ff)"] {
+    padding: 2rem 1.5rem !important;
+    margin: 0 1rem 2rem !important;
+  }
+
+  h2[style*="Contact Information"] {
+    font-size: 1.375rem !important;
+    text-align: center;
+    margin-bottom: 1.5rem !important;
+  }
+
+  /* Contact info items */
+  div[style*="display: flex; align-items: center; gap: 1rem"] {
+    align-items: flex-start !important;
+    gap: 1rem !important;
+    margin-bottom: 1.5rem !important;
+  }
+
+  /* Fix address icon positioning */
+  div[style*="position: relative;bottom: 40px"] {
+    bottom: 0px !important;
+    align-self: flex-start !important;
+    margin-top: 0.25rem;
+  }
+
+  /* Contact info text */
+  div[style*="display: flex; align-items: center; gap: 1rem"] h4 {
+    font-size: 1rem !important;
+    margin-bottom: 0.375rem !important;
+  }
+
+  div[style*="display: flex; align-items: center; gap: 1rem"] p {
+    font-size: 0.875rem !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+  }
+
+  /* Map responsive */
+  iframe {
+    width: 100% !important;
+    height: 250px !important;
+  }
+
+  /* Map container */
+  div[style*="border-radius: 1rem; overflow: hidden; box-shadow"] {
+    margin: 0 1rem;
+  }
+
+  /* Stats section */
+  div[style*="background: #f9fafb"] {
+    padding: 2rem 1rem !important;
+    margin: 3rem 1rem 0 !important;
+  }
+
+  h2[style*="Why Choose SoftTech Institute"] {
+    font-size: 1.5rem !important;
+    margin-bottom: 2rem !important;
+  }
+
+  /* Stats grid - 2x2 on mobile */
+  div[style*="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"] {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 2rem 1rem !important;
+  }
+
+  /* Stats items */
+  div[style*="width: 80px; height: 80px"] {
+    width: 60px !important;
+    height: 60px !important;
+    font-size: 1.5rem !important;
+  }
+
+  div[style*="grid-template-columns: repeat(2, 1fr)"] h3 {
+    font-size: 1.375rem !important;
+    margin-bottom: 0.25rem !important;
+  }
+
+  div[style*="grid-template-columns: repeat(2, 1fr)"] p {
+    font-size: 0.875rem !important;
+  }
+}
+
+/* Small tablets: 481px to 768px */
+@media (min-width: 481px) and (max-width: 768px) {
+  /* Form padding increase */
+  div[style*="background: white; border-radius: 1rem; padding: 3rem"] {
+    padding: 2.5rem !important;
+    margin: 0 2rem 3rem !important;
+  }
+
+  /* Contact info card */
+  div[style*="background: linear-gradient(135deg, #107fff, #7dc2ff)"] {
+    padding: 2.5rem !important;
+    margin: 0 2rem 2rem !important;
+  }
+
+  /* Map height */
+  iframe {
+    height: 280px !important;
+  }
+
+  /* Stats back to 4 columns */
+  div[style*="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))"] {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+
+  div[style*="width: 80px; height: 80px"] {
+    width: 70px !important;
+    height: 70px !important;
+  }
+}
+
+/* Tablets: 769px to 1024px */
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* Adjust main grid gap */
+  div[style*="display: grid; grid-template-columns: 1fr 1fr"] {
+    gap: 3rem !important;
+  }
+
+  /* Form and contact card padding */
+  div[style*="background: white; border-radius: 1rem; padding: 3rem"] {
+    padding: 2.5rem !important;
+  }
+
+  div[style*="background: linear-gradient(135deg, #107fff, #7dc2ff)"] {
+    padding: 2.5rem !important;
+  }
+
+  /* Map height */
+  iframe {
+    height: 280px !important;
+  }
+}
+
+/* Very small screens: up to 480px */
+@media (max-width: 480px) {
+  /* Extra mobile optimizations */
+  main[style*="padding-top: 120px"] {
+    padding-top: 100px !important;
+  }
+
+  /* Page container */
+  div[style*="padding: 60px 0"] {
+    padding: 40px 0 !important;
+  }
+
+  /* Title even smaller */
+  h1[style*="font-size: 3rem"] {
+    font-size: 1.875rem !important;
+  }
+
+  /* Form and contact cards with less margin */
+  div[style*="background: white; border-radius: 1rem; padding: 3rem"] {
+    margin: 0 0.5rem 3rem !important;
+    padding: 1.5rem !important;
+  }
+
+  div[style*="background: linear-gradient(135deg, #107fff, #7dc2ff)"] {
+    margin: 0 0.5rem 2rem !important;
+    padding: 1.5rem !important;
+  }
+
+  /* Map container */
+  div[style*="border-radius: 1rem; overflow: hidden; box-shadow"] {
+    margin: 0 0.5rem;
+  }
+
+  /* Stats section */
+  div[style*="background: #f9fafb"] {
+    margin: 3rem 0.5rem 0 !important;
+    padding: 1.5rem 1rem !important;
+  }
+}
+
+/*Courses responsive nes*/
+
+/* ===== DESIGN POLISH FIXES ===== */
+
+/* Fix 1: Improve Typography Hierarchy */
+.stgi-hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem); /* Responsive font sizing */
+  letter-spacing: -0.02em; /* Tighter letter spacing */
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  font-weight: 800;
+}
+
+.stgi-hero-subtitle {
+  font-size: clamp(1rem, 2.5vw, 1.375rem);
+  line-height: 1.6;
+  color: #4b5563; /* Better contrast */
+  max-width: 650px;
+  margin: 0 auto 3rem;
+}
+
+/* Fix 2: Better Course Card Spacing */
+.stgi-course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 2rem; /* More consistent spacing */
+  margin-top: 3rem;
+  padding: 0 1rem;
+}
+
+/* Fix 3: Improve Card Visual Consistency */
+.stgi-course-card {
+  background: rgba(
+    255,
+    255,
+    255,
+    0.95
+  ); /* More opaque for better readability */
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 1.25rem; /* Slightly smaller radius */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.1); /* Layered shadows */
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stgi-course-card:hover {
+  transform: translateY(-8px) scale(1.01); /* Less aggressive hover */
+  box-shadow: 0 20px 40px rgba(102, 126, 234, 0.15),
+    0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Fix 4: Better Button Consistency */
+.stgi-enroll-btn,
+.stgi-preview-btn,
+.stgi-filter-btn.active {
+  font-weight: 600;
+  border-radius: 50px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 0.95rem; /* Consistent font size */
+  letter-spacing: 0.025em;
+}
+
+/* Fix 5: Improve Filter Tab Spacing */
+.stgi-filter-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0 1rem;
+}
+
+.stgi-filter-btn {
+  padding: 0.875rem 1.75rem;
+  min-width: 120px; /* Consistent button widths */
+  text-align: center;
+}
+
+/* Fix 6: Better Course Meta Layout */
+.stgi-course-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(229, 231, 235, 0.3);
+}
+
+/* Fix 7: Improve Instructor Section */
+.stgi-course-instructor {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  background: rgba(249, 250, 251, 0.8);
+  border-radius: 1rem;
+  border: 1px solid rgba(229, 231, 235, 0.4);
+}
+
+/* Fix 8: Better Price Display */
+.stgi-course-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+}
+
+.stgi-price-current {
+  font-size: 1.75rem; /* Larger price */
+  font-weight: 800;
+  color: #667eea;
+  line-height: 1;
+}
+
+.stgi-price-original {
+  font-size: 1rem;
+  color: #9ca3af;
+  text-decoration: line-through;
+  opacity: 0.8;
+}
+
+/* Fix 9: Improve Hero Stats Spacing */
+.stgi-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+  padding: 0 1rem;
+}
+
+.stgi-stat {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 1.25rem;
+  transition: all 0.3s ease;
+}
+
+/* Fix 10: Better Testimonial Cards */
+.stgi-testimonial-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  text-align: center;
+  margin: 0 0.5rem; /* Better spacing in carousel */
+  min-height: 300px; /* Consistent card heights */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Fix 11: Enhanced Mobile Responsiveness */
+@media (max-width: 768px) {
+  .stgi-course-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 0 1rem;
+  }
+
+  .stgi-hero-stats {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .stgi-filter-tabs {
+    gap: 0.5rem;
+  }
+
+  .stgi-filter-btn {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.875rem;
+    min-width: 100px;
+  }
+
+  .stgi-course-card {
+    margin: 0;
+  }
+
+  .stgi-card-content {
+    padding: 1.75rem;
+  }
+}
+
+/* Fix 12: Improve Focus States for Accessibility */
+.stgi-filter-btn:focus,
+.stgi-enroll-btn:focus,
+.stgi-preview-btn:focus {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.2);
+}
+
+/* Fix 13: Better Animation Performance */
+.stgi-course-card,
+.stgi-filter-btn,
+.stgi-enroll-btn {
+  will-change: transform;
+}
+
+/* Fix 14: Smoother Scroll Behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Fix 15: Better Loading States */
+.stgi-course-card.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.stgi-course-card.loading::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(102, 126, 234, 0.3);
+  border-top: 3px solid #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  transform: translate(-50%, -50%);
+}
+
+@keyframes spin {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
